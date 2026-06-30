@@ -6,4 +6,3 @@ LOCAL_PATH := $(call my-dir)
 
 ifneq ($(filter merlinx lancelot,$(TARGET_DEVICE)),)
 
-endif
